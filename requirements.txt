@@ -10,3 +10,5 @@ jupyter
 ipykernel
 kaggle
 av
+streamlit-webrtc
+ultralytics
